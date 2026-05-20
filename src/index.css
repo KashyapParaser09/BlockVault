@@ -1,0 +1,14 @@
+/* Import Google Fonts if you want a specific font, like Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* These are the core Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can add any custom base styles or new components here.
+  For example, to set the default font for the entire application:
+*/
+body {
+  font-family: 'Inter', sans-serif;
+}
